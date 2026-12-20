@@ -119,3 +119,7 @@ python tools\tab5_console.py COM9 "food" 8 --wait-for "cat>"
 - 猫的精灵图派生自 OpenGameArt 的 **"[LPC] Cats and Dogs"**（作者 bluecarrot16，**CC-BY 3.0**），
   本项目把白猫配色改成**暹罗配色**（奶油身 + 深褐重点）。署名与要求见 `assets/CREDITS.md`。
 - 本仓库其余代码：与上游 pocket-tank 一致（MIT）。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
